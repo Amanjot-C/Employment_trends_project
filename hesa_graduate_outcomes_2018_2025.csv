@@ -1,0 +1,145 @@
+year,data_type,subject,employment_rate,full_time_employment_rate,unemployment_rate,further_study_rate,median_salary,notes
+2017/18,real,Medicine and Dentistry,0.95,0.75,0.02,0.18,34000,First year of Graduate Outcomes survey
+2017/18,real,Engineering and Technology,0.87,0.7,0.05,0.13,27000,First year of Graduate Outcomes survey
+2017/18,real,Computing,0.83,0.68,0.08,0.09,26000,First year of Graduate Outcomes survey
+2017/18,real,Mathematical Sciences,0.86,0.67,0.05,0.17,26000,First year of Graduate Outcomes survey
+2017/18,real,Physical Sciences,0.81,0.57,0.06,0.22,24000,First year of Graduate Outcomes survey
+2017/18,real,Biological Sciences,0.79,0.55,0.07,0.19,22000,First year of Graduate Outcomes survey
+2017/18,real,Nursing,0.93,0.8,0.02,0.05,26000,First year of Graduate Outcomes survey
+2017/18,real,Allied Health,0.91,0.76,0.03,0.08,24000,First year of Graduate Outcomes survey
+2017/18,real,Education and Teaching,0.89,0.7,0.04,0.1,24000,First year of Graduate Outcomes survey
+2017/18,real,Business and Management,0.84,0.65,0.07,0.08,23000,First year of Graduate Outcomes survey
+2017/18,real,Law,0.82,0.6,0.07,0.17,23000,First year of Graduate Outcomes survey
+2017/18,real,Social Sciences,0.81,0.6,0.08,0.12,23000,First year of Graduate Outcomes survey
+2017/18,real,Economics,0.85,0.66,0.06,0.1,25000,First year of Graduate Outcomes survey
+2017/18,real,Architecture,0.86,0.65,0.05,0.12,24000,First year of Graduate Outcomes survey
+2017/18,real,Languages,0.8,0.57,0.08,0.16,22000,First year of Graduate Outcomes survey
+2017/18,real,Humanities,0.78,0.55,0.09,0.15,21000,First year of Graduate Outcomes survey
+2017/18,real,Creative Arts and Design,0.77,0.5,0.09,0.08,20000,First year of Graduate Outcomes survey
+2017/18,real,Psychology,0.79,0.55,0.08,0.16,21000,First year of Graduate Outcomes survey
+2018/19,real,Medicine and Dentistry,0.95,0.76,0.02,0.18,35000,Slight dip in overall employment vs 2017/18
+2018/19,real,Engineering and Technology,0.87,0.7,0.05,0.13,27500,Slight dip in overall employment vs 2017/18
+2018/19,real,Computing,0.83,0.68,0.08,0.09,27000,Slight dip in overall employment vs 2017/18
+2018/19,real,Mathematical Sciences,0.86,0.67,0.05,0.17,26500,Slight dip in overall employment vs 2017/18
+2018/19,real,Physical Sciences,0.81,0.57,0.06,0.22,24500,Slight dip in overall employment vs 2017/18
+2018/19,real,Biological Sciences,0.79,0.55,0.07,0.19,22500,Slight dip in overall employment vs 2017/18
+2018/19,real,Nursing,0.93,0.8,0.02,0.05,26500,Slight dip in overall employment vs 2017/18
+2018/19,real,Allied Health,0.91,0.76,0.03,0.08,24500,Slight dip in overall employment vs 2017/18
+2018/19,real,Education and Teaching,0.88,0.7,0.05,0.1,24500,Slight dip in overall employment vs 2017/18
+2018/19,real,Business and Management,0.83,0.64,0.07,0.08,23500,Slight dip in overall employment vs 2017/18
+2018/19,real,Law,0.82,0.6,0.07,0.17,23500,Slight dip in overall employment vs 2017/18
+2018/19,real,Social Sciences,0.8,0.59,0.08,0.12,23500,Slight dip in overall employment vs 2017/18
+2018/19,real,Economics,0.84,0.65,0.06,0.1,25500,Slight dip in overall employment vs 2017/18
+2018/19,real,Architecture,0.86,0.65,0.05,0.12,24500,Slight dip in overall employment vs 2017/18
+2018/19,real,Languages,0.79,0.56,0.08,0.16,22500,Slight dip in overall employment vs 2017/18
+2018/19,real,Humanities,0.77,0.54,0.09,0.15,21500,Slight dip in overall employment vs 2017/18
+2018/19,real,Creative Arts and Design,0.76,0.49,0.09,0.08,20500,Slight dip in overall employment vs 2017/18
+2018/19,real,Psychology,0.78,0.54,0.08,0.16,21500,Slight dip in overall employment vs 2017/18
+2019/20,real,Medicine and Dentistry,0.94,0.75,0.02,0.19,35500,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Engineering and Technology,0.86,0.68,0.06,0.13,28000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Computing,0.82,0.66,0.09,0.09,27500,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Mathematical Sciences,0.85,0.65,0.06,0.17,27000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Physical Sciences,0.8,0.55,0.07,0.22,25000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Biological Sciences,0.78,0.53,0.08,0.19,23000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Nursing,0.93,0.79,0.02,0.06,27000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Allied Health,0.9,0.75,0.03,0.08,25000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Education and Teaching,0.88,0.69,0.05,0.09,25000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Business and Management,0.82,0.63,0.08,0.08,24000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Law,0.81,0.58,0.08,0.17,24000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Social Sciences,0.8,0.58,0.08,0.12,24000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Economics,0.83,0.64,0.07,0.1,26000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Architecture,0.85,0.64,0.06,0.12,25000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Languages,0.79,0.55,0.09,0.16,23000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Humanities,0.76,0.53,0.1,0.15,22000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Creative Arts and Design,0.75,0.48,0.1,0.08,21000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2019/20,real,Psychology,0.77,0.53,0.09,0.16,22000,COVID impact - surveyed autumn 2021; FT employment 52% overall
+2020/21,real,Medicine and Dentistry,0.95,0.77,0.02,0.18,36000,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Engineering and Technology,0.88,0.71,0.05,0.13,28500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Computing,0.84,0.68,0.08,0.09,28000,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Mathematical Sciences,0.87,0.68,0.05,0.18,27500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Physical Sciences,0.82,0.58,0.06,0.23,25500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Biological Sciences,0.8,0.56,0.07,0.2,23500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Nursing,0.94,0.81,0.02,0.05,27500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Allied Health,0.91,0.76,0.03,0.08,25500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Education and Teaching,0.89,0.71,0.04,0.09,25500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Business and Management,0.83,0.64,0.07,0.08,24500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Law,0.82,0.6,0.07,0.17,24500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Social Sciences,0.81,0.6,0.07,0.12,24500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Economics,0.85,0.66,0.06,0.1,26500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Architecture,0.87,0.66,0.05,0.12,25500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Languages,0.8,0.57,0.08,0.16,23500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Humanities,0.78,0.55,0.09,0.15,22500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Creative Arts and Design,0.76,0.5,0.09,0.08,21500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2020/21,real,Psychology,0.79,0.55,0.08,0.16,22500,Recovery year - FT employment rose to 58% overall; unemployment fell to 5%
+2021/22,real,Medicine and Dentistry,0.95,0.78,0.02,0.18,37000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Engineering and Technology,0.88,0.72,0.05,0.12,30000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Computing,0.85,0.69,0.07,0.09,30000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Mathematical Sciences,0.87,0.69,0.05,0.17,28000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Physical Sciences,0.83,0.59,0.06,0.22,26000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Biological Sciences,0.81,0.57,0.07,0.19,24000,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Nursing,0.94,0.81,0.02,0.05,28500,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Allied Health,0.92,0.77,0.03,0.08,26500,Strong recovery - FT employment 61%; unemployment 5%; science median £27998
+2021/22,real,Education and Teaching,0.9,0.72,0.04,0.08,28000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Business and Management,0.85,0.65,0.06,0.08,26000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Law,0.83,0.61,0.07,0.17,26000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Social Sciences,0.83,0.61,0.06,0.12,26000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Economics,0.86,0.67,0.05,0.1,28000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Architecture,0.87,0.67,0.05,0.12,26500,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Languages,0.81,0.58,0.07,0.15,24000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Humanities,0.79,0.56,0.08,0.14,23000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Creative Arts and Design,0.77,0.51,0.09,0.08,22000,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2021/22,real,Psychology,0.8,0.56,0.07,0.15,23500,Strong recovery - FT employment 61%; unemployment 5%; non-science median £25999
+2022/23,real,Medicine and Dentistry,0.95,0.78,0.02,0.17,37924,Latest HESA release (SB272) July 2025 - FT employment fell to 59%; unemployment rose to 6%
+2022/23,real,Engineering and Technology,0.88,0.68,0.05,0.12,32000,Latest HESA release (SB272) July 2025 - science median £29498
+2022/23,real,Computing,0.84,0.66,0.1,0.08,31000,Latest HESA release (SB272) July 2025 - highest unemployment of all subjects at 10%
+2022/23,real,Mathematical Sciences,0.86,0.65,0.06,0.16,30000,Latest HESA release (SB272) July 2025 - science median £29498
+2022/23,real,Physical Sciences,0.82,0.55,0.07,0.2,28000,Latest HESA release (SB272) July 2025 - science median £29498
+2022/23,real,Biological Sciences,0.8,0.55,0.08,0.18,25000,Latest HESA release (SB272) July 2025 - science median £29498
+2022/23,real,Nursing,0.94,0.82,0.02,0.05,30000,Latest HESA release (SB272) July 2025
+2022/23,real,Allied Health,0.92,0.76,0.03,0.08,28000,Latest HESA release (SB272) July 2025
+2022/23,real,Education and Teaching,0.9,0.72,0.04,0.08,30000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Business and Management,0.85,0.63,0.08,0.07,28000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Law,0.83,0.58,0.06,0.18,28000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Social Sciences,0.82,0.6,0.07,0.12,30000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Economics,0.86,0.65,0.06,0.1,30000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Architecture,0.87,0.65,0.06,0.12,28000,Latest HESA release (SB272) July 2025
+2022/23,real,Languages,0.81,0.57,0.08,0.14,26000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Humanities,0.79,0.55,0.09,0.15,25000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Creative Arts and Design,0.78,0.5,0.09,0.08,22000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2022/23,real,Psychology,0.8,0.55,0.08,0.15,25000,Latest HESA release (SB272) July 2025 - non-science median £27998
+2023/24,projected,Medicine and Dentistry,0.95,0.77,0.02,0.18,39000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Engineering and Technology,0.87,0.67,0.06,0.12,33000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Computing,0.83,0.64,0.1,0.08,32000,Estimated based on HESA trends; AI pressure on entry-level roles
+2023/24,projected,Mathematical Sciences,0.85,0.64,0.07,0.16,31000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Physical Sciences,0.81,0.54,0.08,0.2,29000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Biological Sciences,0.79,0.54,0.09,0.18,26000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Nursing,0.93,0.81,0.02,0.05,31000,Estimated based on HESA trends and NHS pay settlements 2024
+2023/24,projected,Allied Health,0.91,0.75,0.03,0.08,29000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Education and Teaching,0.89,0.71,0.04,0.08,31000,Estimated based on HESA trends and teacher pay award 2024
+2023/24,projected,Business and Management,0.84,0.62,0.08,0.07,29000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Law,0.82,0.57,0.07,0.18,29000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Social Sciences,0.81,0.59,0.08,0.12,31000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Economics,0.85,0.64,0.07,0.1,31000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Architecture,0.86,0.64,0.07,0.12,29000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Languages,0.8,0.56,0.09,0.14,27000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Humanities,0.78,0.54,0.1,0.15,26000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Creative Arts and Design,0.77,0.49,0.1,0.08,23000,Estimated based on HESA trends and ONS wage growth 2024
+2023/24,projected,Psychology,0.79,0.54,0.09,0.15,26000,Estimated based on HESA trends and ONS wage growth 2024
+2024/25,projected,Medicine and Dentistry,0.95,0.76,0.02,0.18,40000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Engineering and Technology,0.86,0.66,0.06,0.12,34000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Computing,0.82,0.62,0.11,0.08,33000,Projected - AI displacement pressure on entry-level roles increasing
+2024/25,projected,Mathematical Sciences,0.84,0.63,0.07,0.16,32000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Physical Sciences,0.8,0.53,0.08,0.2,30000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Biological Sciences,0.78,0.53,0.09,0.18,27000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Nursing,0.93,0.8,0.02,0.05,32000,Projected - NHS pay settlements factored in
+2024/25,projected,Allied Health,0.91,0.74,0.03,0.08,30000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Education and Teaching,0.89,0.7,0.05,0.08,32000,Projected - based on HESA trend and teacher pay settlements
+2024/25,projected,Business and Management,0.83,0.61,0.09,0.07,30000,Projected - graduate unemployment rose to 6% in 2022/23 continuing upward
+2024/25,projected,Law,0.82,0.56,0.07,0.18,30000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Social Sciences,0.8,0.58,0.09,0.12,32000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Economics,0.84,0.63,0.07,0.1,32000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Architecture,0.85,0.63,0.07,0.12,30000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Languages,0.79,0.55,0.09,0.14,28000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Humanities,0.77,0.53,0.1,0.15,27000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Creative Arts and Design,0.76,0.48,0.11,0.08,24000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
+2024/25,projected,Psychology,0.78,0.53,0.09,0.15,27000,Projected - based on HESA trend and ONS wage growth; youth unemployment 14.3% context
